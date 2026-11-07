@@ -1,5 +1,3 @@
-# Hall of Fame
-
 Security issues found in, and fixed in,
 [caddy-wekan-plugin](https://github.com/wekan/caddy-wekan-plugin) - WeKan written in
 Go inside Caddy, part of [Weddy](https://github.com/wekan/weddy). The same columns as
